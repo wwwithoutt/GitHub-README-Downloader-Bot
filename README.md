@@ -1,22 +1,22 @@
-# GitHub README Downloader Bot 🤖
+# GitHub README Scraper Bot 🤖
 
-An educational project designed to explore web automation and scraping using **Python** and **Playwright**. The bot logs into a GitHub account, navigates through user repositories, and automatically downloads the raw `README.md` file.
+An educational project for learning web scraping and browser automation using **Playwright** and **Python**. The script logs into a GitHub account, finds a repository, and automatically downloads the README.md source file.
 
-## 🎯 Objectives & Features
-* **Async Python:** Built with `asyncio` for non-blocking I/O.
-* **Browser Automation:** Uses Playwright (Chromium) to handle modern web interfaces.
-* **Human-like Interaction:** Simulates natural typing speeds with input delays.
-* **Credential Security:** Reads authentication details securely from environment variables.
+## 🎯 Objectives
 
-## 🛠 Tech Stack
+* Practice writing asynchronous Python code (`asyncio`).
+* Learn browser automation using Playwright (Chromium).
+* Handle key press delays to mimic human behavior.
+* Store credentials using environment variables (`.env`).
+
+## 🛠 Technologies
+
 * **Python 3.x**
-* **Playwright** (Async API)
-* **python-dotenv**
+* **Playwright** (Asynchronous API) — Browser automation
+* **python-dotenv** — Environment variables
 
-## 🚀 Getting Started
+## 🚀 Installation
 
-### 1. Installation
-Install the required dependencies and setup Chromium:
-```bash
-pip install playwright python-dotenv
-playwright install chromium
+### 1.
+
+Translated with DeepL.com (free version)
