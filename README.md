@@ -17,6 +17,4 @@ An educational project for learning web scraping and browser automation using **
 
 ## 🚀 Installation
 
-### 1.
 
-Translated with DeepL.com (free version)
